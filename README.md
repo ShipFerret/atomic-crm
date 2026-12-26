@@ -1,4 +1,4 @@
-# Atomic CRM
+# Atomic
 
 A full-featured CRM built with React, shadcn-admin-kit, and Supabase.
 
